@@ -1,0 +1,514 @@
+{
+	"info": {
+		"_postman_id": "a020f98c-57a1-4f92-8e24-be60e018c01f",
+		"name": "BB-New-API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "38416280"
+	},
+	"item": [
+		{
+			"name": "get_bb_order_details",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "_KAPTURECRM_SESSION=elsl006uxosan2fn2ts9;; JSESSIONID=DD6A4B3D0D59DBC348543AFBB9724DAC; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; JSESSIONID=9FAA7591324080C3256C2555E9708C32; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; session_expire=eyJzeXN0ZW1UaW1lIjoxNzM4NjYxNzQzODAxLCJleHBpcnlUaW1lIjoxNzM4Njk3NzQzODAxfQ=="
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "Authorization",
+						"value": "Basic Y2MuYm90QGthcHR1cmVjcm0uY29tOiV6dTRNQyUzRyVkaQ=="
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"configId\": \"672\",\n    \"orderId\": \"1671605431\",\n    \"email\": \"admin.bot@bigbasket.com\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail",
+					"protocol": "https",
+					"host": [
+						"bigbasket",
+						"kapdesk",
+						"com"
+					],
+					"path": [
+						"ms",
+						"ticketcustomer",
+						"order",
+						"other-detail"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail' \\\n--header 'Cookie: _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9;; JSESSIONID=DD6A4B3D0D59DBC348543AFBB9724DAC; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; JSESSIONID=9FAA7591324080C3256C2555E9708C32; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; session_expire=eyJzeXN0ZW1UaW1lIjoxNzM4NjYxNzQzODAxLCJleHBpcnlUaW1lIjoxNzM4Njk3NzQzODAxfQ==' \\\n--header 'Content-Type: application/json' \\\n--header 'Authorization: Basic Y2MuYm90QGthcHR1cmVjcm0uY29tOiV6dTRNQyUzRyVkaQ==' \\\n--data-raw '{\n    \"configId\": \"672\",\n    \"orderId\": \"1601063444\",\n    \"email\": \"admin.bot@bigbasket.com\"\n}'\n"
+			},
+			"response": []
+		},
+		{
+			"name": "get_bb_member_orders",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "_KAPTURECRM_SESSION=elsl006uxosan2fn2ts9;; JSESSIONID=DD6A4B3D0D59DBC348543AFBB9724DAC; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; JSESSIONID=9FAA7591324080C3256C2555E9708C32; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; session_expire=eyJzeXN0ZW1UaW1lIjoxNzM4NjYxNzQzODAxLCJleHBpcnlUaW1lIjoxNzM4Njk3NzQzODAxfQ=="
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "Authorization",
+						"value": "Basic Y2MuYm90QGthcHR1cmVjcm0uY29tOiV6dTRNQyUzRyVkaQ=="
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"configId\": \"907\",\n    \"customerId\": \"8393576\",\n    \"email\": \"admin.bot@bigbasket.com\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail",
+					"protocol": "https",
+					"host": [
+						"bigbasket",
+						"kapdesk",
+						"com"
+					],
+					"path": [
+						"ms",
+						"ticketcustomer",
+						"order",
+						"other-detail"
+					]
+				},
+				"description": "Generated from cURL: curl --location '[https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail'](https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail')  \n\\--header 'Cookie: _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9;; JSESSIONID=DD6A4B3D0D59DBC348543AFBB9724DAC; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; JSESSIONID=9FAA7591324080C3256C2555E9708C32; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; session_expire=eyJzeXN0ZW1UaW1lIjoxNzM4NjYxNzQzODAxLCJleHBpcnlUaW1lIjoxNzM4Njk3NzQzODAxfQ=='  \n\\--header 'Content-Type: application/json'  \n\\--header 'Authorization: Basic Y2MuYm90QGthcHR1cmVjcm0uY29tOiV6dTRNQyUzRyVkaQ=='  \n\\--data-raw '{  \n\"configId\": \"907\",  \n\"customerId\": \"8098438\",  \n\"email\": \"[admin.bot@bigbasket.com](https://mailto:admin.bot@bigbasket.com)\"  \n}'"
+			},
+			"response": []
+		},
+		{
+			"name": "get_bb_member_details",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "%zu4MC%3G%di",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "cc.bot@kapturecrm.com",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "_KAPTURECRM_SESSION=elsl006uxosan2fn2ts9;; JSESSIONID=DD6A4B3D0D59DBC348543AFBB9724DAC; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; JSESSIONID=758DC85A375BB37A882F4590F8949808; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; session_expire=eyJzeXN0ZW1UaW1lIjoxNzM4NjYxNzQzODAxLCJleHBpcnlUaW1lIjoxNzM4Njk3NzQzODAxfQ=="
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"configId\": \"908\",\n    \"phone\": \"9844523675\",\n    \"email\": \"\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail",
+					"protocol": "https",
+					"host": [
+						"bigbasket",
+						"kapdesk",
+						"com"
+					],
+					"path": [
+						"ms",
+						"ticketcustomer",
+						"order",
+						"other-detail"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail' \\\n--header 'Cookie: _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9;; JSESSIONID=DD6A4B3D0D59DBC348543AFBB9724DAC; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; JSESSIONID=758DC85A375BB37A882F4590F8949808; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; session_expire=eyJzeXN0ZW1UaW1lIjoxNzM4NjYxNzQzODAxLCJleHBpcnlUaW1lIjoxNzM4Njk3NzQzODAxfQ==' \\\n--header 'Content-Type: application/json' \\\n--data-raw '{\n    \"configId\": \"908\",\n    \"email\": \"chakkravarthy.sp@gmail.com\",\n    \"phone\": \"9884344993\"\n}'\n"
+			},
+			"response": []
+		},
+		{
+			"name": "get_eta_details",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "_KAPTURECRM_SESSION=elsl006uxosan2fn2ts9;; JSESSIONID=DD6A4B3D0D59DBC348543AFBB9724DAC; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; JSESSIONID=9FAA7591324080C3256C2555E9708C32; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; session_expire=eyJzeXN0ZW1UaW1lIjoxNzM4NjYxNzQzODAxLCJleHBpcnlUaW1lIjoxNzM4Njk3NzQzODAxfQ=="
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					},
+					{
+						"key": "Authorization",
+						"value": "Basic Y2MuYm90QGthcHR1cmVjcm0uY29tOiV6dTRNQyUzRyVkaQ=="
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"configId\": \"346\",\n    \"orderId\": \"1664031433\",\n    \"email\": \"admin.bot@bigbasket.com\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail",
+					"protocol": "https",
+					"host": [
+						"bigbasket",
+						"kapdesk",
+						"com"
+					],
+					"path": [
+						"ms",
+						"ticketcustomer",
+						"order",
+						"other-detail"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail' \\\n--header 'Cookie: _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9;; JSESSIONID=DD6A4B3D0D59DBC348543AFBB9724DAC; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; JSESSIONID=9FAA7591324080C3256C2555E9708C32; JSESSIONRID=3SDmlhjtZ1s1DmlhjtZ; _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; session_expire=eyJzeXN0ZW1UaW1lIjoxNzM4NjYxNzQzODAxLCJleHBpcnlUaW1lIjoxNzM4Njk3NzQzODAxfQ==' \\\n--header 'Content-Type: application/json' \\\n--header 'Authorization: Basic Y2MuYm90QGthcHR1cmVjcm0uY29tOiV6dTRNQyUzRyVkaQ==' \\\n--data-raw '{\n    \"configId\": \"346\",\n    \"orderId\": \"1535091762\",\n    \"email\": \"admin.bot@bigbasket.com\"\n}'\n"
+			},
+			"response": []
+		},
+		{
+			"name": "cancel_order",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "_KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; JSESSIONID=751712F223839E678968C62D3B1A61BD"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"configId\": \"657\",\n    \"orderId\": \" 1379936870\",\n    \"customerId\": \"70996\",\n    \"email\": \"brahmanandam.s@bigbasket.com\",\n    \"otherDetail\": {\n        \"reasonSlug\": \"Customer Request - Delay\",\n        \"userComment\": \"This is test from Kapture Postman\"\n    }\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail",
+					"protocol": "https",
+					"host": [
+						"bigbasket",
+						"kapdesk",
+						"com"
+					],
+					"path": [
+						"ms",
+						"ticketcustomer",
+						"order",
+						"other-detail"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail' \\\n--header 'Cookie: _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; JSESSIONID=751712F223839E678968C62D3B1A61BD' \\\n--header 'Content-Type: application/json' \\\n--data-raw '{\n\"configId\": \"657\",\n\"orderId\": \" 1379936870\",\n\"customerId\": \"70996\",\n\"email\": \"brahmanandam.s@bigbasket.com\",\n\"otherDetail\": {\n\"reasonSlug\": \"Customer Request - Customer wrongly ordered\",\n\"userComment\": \"This is test from Kapture Postman\"\n}\n}'\n"
+			},
+			"response": []
+		},
+		{
+			"name": "reprocess_order",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "_KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; JSESSIONID=751712F223839E678968C62D3B1A61BD"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"configId\": \"658\",\n    \"orderId\": \" 1664031668\",\n    \"email\": \"admin.bot@bigbasket.com\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail",
+					"protocol": "https",
+					"host": [
+						"bigbasket",
+						"kapdesk",
+						"com"
+					],
+					"path": [
+						"ms",
+						"ticketcustomer",
+						"order",
+						"other-detail"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail' \\\n--header 'Cookie: _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; JSESSIONID=751712F223839E678968C62D3B1A61BD' \\\n--header 'Content-Type: application/json' \\\n--data-raw '{\n\"configId\": \"658\",\n\"orderId\": \" 1379936870\",\n\"email\": \"brahmanandam.s@bigbasket.com\"\n}'\n"
+			},
+			"response": []
+		},
+		{
+			"name": "reprocess_and_create_order",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": [
+						{
+							"key": "password",
+							"value": "Test@1234",
+							"type": "string"
+						},
+						{
+							"key": "username",
+							"value": "test@1235",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "_KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; JSESSIONID=751712F223839E678968C62D3B1A61BD"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"configId\": \"659\",\n    \"orderId\": \"1664031668\",\n    \"email\": \"admin.bot@bigbasket.com\",\n    \"otherDetail\": {\n        \"porderid\": \"1776416181\",\n        \"slots\": [\n            {\n                \"slot_date\": \"2025-03-25\",\n                \"slot_definition_id\": 263,\n                \"template_slot_id\": 5352,\n                \"shipment_id\": 1\n            }\n        ],\n        \"shipmentgroupid\": 1,\n        \"admincomment\": \"Ticket processed from Conversational Chatbot Customer Request - Customer Not Available\",\n        \"cancelreason\": \"Customer Request - Customer not available\"\n    }\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail",
+					"protocol": "https",
+					"host": [
+						"bigbasket",
+						"kapdesk",
+						"com"
+					],
+					"path": [
+						"ms",
+						"ticketcustomer",
+						"order",
+						"other-detail"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail' \\\n--header 'Cookie: _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; JSESSIONID=751712F223839E678968C62D3B1A61BD' \\\n--header 'Content-Type: application/json' \\\n--data-raw '{\n\"configId\": \"659\",\n\"orderId\": \"1376264213\",\n\"email\": \"brahmanandam.s@bigbasket.com\",\n\"otherDetail\": {\n\"porderid\": \"1431453564\",\n\"slots\": [\n{\n\"slot_date\": \"2024-01-11\",\n\"slot_definition_id\": 44,\n\"template_slot_id\": 3751,\n\"shipment_id\": 1\n}\n],\n\"shipmentgroupid\": 1,\n\"admincomment\": \"reprocessing the orderTest\",\n\"cancelreason\": \"Customer Request - Customer not available\"\n}\n}'\n"
+			},
+			"response": []
+		},
+		{
+			"name": "Get-return-exchange-items  ",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "_KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; JSESSIONID=6765E5F52A1B789D79B8D00D494E0420"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"configId\": \"660\",\n    \"orderId\": \"1648971909\",\n    \"email\": \"brahmanandam.s@bigbasket.com\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail",
+					"protocol": "https",
+					"host": [
+						"bigbasket",
+						"kapdesk",
+						"com"
+					],
+					"path": [
+						"ms",
+						"ticketcustomer",
+						"order",
+						"other-detail"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail' \\\n--header 'Cookie: _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; JSESSIONID=6765E5F52A1B789D79B8D00D494E0420' \\\n--header 'Content-Type: application/json' \\\n--data-raw '{\n    \"configId\": \"660\",\n    \"orderId\": \"1376264213\",\n    \"email\": \"brahmanandam.s@bigbasket.com\"\n}'"
+			},
+			"response": []
+		},
+		{
+			"name": "confirm-return-items",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "_KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; JSESSIONID=302AD2EA26CCE18D87592B7DB98A5E4C"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"configId\": \"662\",\n    \"orderId\": \"1337269681\",\n    \"email\": \"brahmanandam.s@bigbasket.com\",\n    \"otherDetail\": {\n        \"PICKUPPOID\": \"1390143266\",\n        \"items\": [\n            {\n                \"reason\": \"Damaged Product\",\n                \"return_type\": \"pickup\",\n                \"item_feedback\": \"\",\n                \"sp\": 435.0,\n                \"quantity\": 2.0,\n                \"sku\": \"279587\",\n                \"reason_id\": 1\n            }\n        ],\n        \"slot\": {\n            \"cutoff\": \"2024-01-11 18:30:00\",\n            \"slot_start_date\": \"2024-01-11\",\n            \"medium_eta\": \"Get it in 6 hrs\",\n            \"slot_start_timestamp\": 1704979800000,\n            \"is_repeated\": false,\n            \"long_eta\": \"Get it in 6 hrs\",\n            \"short_eta\": \"6 hrs\",\n            \"blocked\": false,\n            \"slot\": \"7:00 PM - 10:00 PM\",\n            \"slot_instance_id\": 652708448,\n            \"template_slot_id\": 5100,\n            \"capacity\": 1,\n            \"slot_from_time\": \"2024-01-11 19:00\",\n            \"restricted\": false,\n            \"display_slot_date\": \"11 Jan, Thu\",\n            \"slot_definition_id\": 56,\n            \"available\": true,\n            \"sa_id\": 10394,\n            \"paytm_slot_date\": \"11-01-2024\",\n            \"slot_date\": \"2024-01-11\",\n            \"slot_to_time\": \"2024-01-11 22:00\",\n            \"display_prefix\": \"SD77\",\n            \"priority_slot_message\": \"priority slot message\",\n            \"dm_id\": 2,\n            \"slot_blocked\": false,\n            \"day\": \"Today\",\n            \"bb_star_avail\": false,\n            \"show_express\": true,\n            \"is_priority_slot\": false,\n            \"slot_id\": 56,\n            \"time_of_the_day\": \"Evening\"\n        }\n    }\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail",
+					"protocol": "https",
+					"host": [
+						"bigbasket",
+						"kapdesk",
+						"com"
+					],
+					"path": [
+						"ms",
+						"ticketcustomer",
+						"order",
+						"other-detail"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail' \\\n--header 'Cookie: _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; JSESSIONID=302AD2EA26CCE18D87592B7DB98A5E4C' \\\n--header 'Content-Type: application/json' \\\n--data-raw '{\n    \"configId\": \"662\",\n    \"orderId\": \"1337269681\",\n    \"email\": \"brahmanandam.s@bigbasket.com\",\n    \"otherDetail\": {\n        \"PICKUPPOID\": \"1390143266\",\n        \"items\": [\n            {\n                \"reason\": \"Damaged Product\",\n                \"return_type\": \"pickup\",\n                \"item_feedback\": \"\",\n                \"sp\": 435.0,\n                \"quantity\": 2.0,\n                \"sku\": \"279587\",\n                \"reason_id\": 1\n            }\n        ],\n        \"slot\": {\n            \"cutoff\": \"2024-01-11 18:30:00\",\n            \"slot_start_date\": \"2024-01-11\",\n            \"medium_eta\": \"Get it in 6 hrs\",\n            \"slot_start_timestamp\": 1704979800000,\n            \"is_repeated\": false,\n            \"long_eta\": \"Get it in 6 hrs\",\n            \"short_eta\": \"6 hrs\",\n            \"blocked\": false,\n            \"slot\": \"7:00 PM - 10:00 PM\",\n            \"slot_instance_id\": 652708448,\n            \"template_slot_id\": 5100,\n            \"capacity\": 1,\n            \"slot_from_time\": \"2024-01-11 19:00\",\n            \"restricted\": false,\n            \"display_slot_date\": \"11 Jan, Thu\",\n            \"slot_definition_id\": 56,\n            \"available\": true,\n            \"sa_id\": 10394,\n            \"paytm_slot_date\": \"11-01-2024\",\n            \"slot_date\": \"2024-01-11\",\n            \"slot_to_time\": \"2024-01-11 22:00\",\n            \"display_prefix\": \"SD77\",\n            \"priority_slot_message\": \"priority slot message\",\n            \"dm_id\": 2,\n            \"slot_blocked\": false,\n            \"day\": \"Today\",\n            \"bb_star_avail\": false,\n            \"show_express\": true,\n            \"is_priority_slot\": false,\n            \"slot_id\": 56,\n            \"time_of_the_day\": \"Evening\"\n        }\n    }\n}'"
+			},
+			"response": []
+		},
+		{
+			"name": "Get-return-slots",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "_KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; JSESSIONID=6BE45D7682659079CEEC8EEDEB853187"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"configId\": \"661\",\n    \"orderId\": \"1648971909\",\n    \"email\": \"admin.bot@bigbasket.com\",\n    \"otherDetail\": {\n        \"items\": [\n            {\n                \"return_type\": \"pickup\",\n                \"sp\": 169.0,\n                \"quantity\": 1.0,\n                \"sku\": \"40273790\"\n            }\n        ]\n    }\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail",
+					"protocol": "https",
+					"host": [
+						"bigbasket",
+						"kapdesk",
+						"com"
+					],
+					"path": [
+						"ms",
+						"ticketcustomer",
+						"order",
+						"other-detail"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail' \\\n--header 'Cookie: _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; JSESSIONID=6BE45D7682659079CEEC8EEDEB853187' \\\n--header 'Content-Type: application/json' \\\n--data-raw '{\n    \"configId\": \"661\",\n    \"orderId\": \"1337269681\",\n    \"email\": \"brahmanandam.s@bigbasket.com\",\n    \"otherDetail\": {\n        \"items\": [\n            {\n                \"reason\": \"Damaged Product\",\n                \"return_type\": \"pickup\",\n                \"item_feedback\": \"\",\n                \"sp\": 435.0,\n                \"quantity\": 2.0,\n                \"sku\": \"279587\",\n                \"reason_id\": 1\n            }\n        ]\n    }\n}'"
+			},
+			"response": []
+		},
+		{
+			"name": "Get-return-exchange-items",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Cookie",
+						"value": "_KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; JSESSIONID=6765E5F52A1B789D79B8D00D494E0420"
+					},
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"configId\": \"660\",\n    \"orderId\": \"1376264213\",\n    \"email\": \"brahmanandam.s@bigbasket.com\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail",
+					"protocol": "https",
+					"host": [
+						"bigbasket",
+						"kapdesk",
+						"com"
+					],
+					"path": [
+						"ms",
+						"ticketcustomer",
+						"order",
+						"other-detail"
+					]
+				},
+				"description": "Generated from cURL: curl --location 'https://bigbasket.kapdesk.com/ms/ticketcustomer/order/other-detail' \\\n--header 'Cookie: _KAPTURECRM_SESSION=elsl006uxosan2fn2ts9; JSESSIONID=6765E5F52A1B789D79B8D00D494E0420' \\\n--header 'Content-Type: application/json' \\\n--data-raw '{\n    \"configId\": \"660\",\n    \"orderId\": \"1376264213\",\n    \"email\": \"brahmanandam.s@bigbasket.com\"\n}'\n"
+			},
+			"response": []
+		}
+	]
+}
